@@ -23,7 +23,6 @@ Live site: https://calculator.thomasscheiber.com
 - `favicon.svg` and `favicon.png`: browser tab icons.
 - `tests/calculator.test.mjs`: seven tests that run `script.js` in a Node VM with a stub DOM.
 - `scripts/validate.mjs`: checks the asset links, button values, JavaScript syntax and that `package.json` lists no dependencies.
-- `.github/`: a GitHub Actions workflow and scripts for Renovate pull requests.
 
 ## Requirements
 
